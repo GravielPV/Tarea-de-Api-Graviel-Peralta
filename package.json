@@ -1,0 +1,15 @@
+{
+  "name": "peliculas-api",
+  "version": "1.0.0",
+  "description": "API para gestionar películas vistas",
+  "main": "app1.js",
+  "scripts": {
+    "start": "node app1.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.22.3"
+  }
+}
